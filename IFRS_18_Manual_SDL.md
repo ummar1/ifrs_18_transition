@@ -1,14 +1,14 @@
 # IFRS 18 transition manual
 
 **Saher Distributors Limited (SDL), Finance Department**
-**Date:** 16 December 2026 (second draft)
+**Date:** 16 December 2026 (third draft)
 **Amounts:** Rs million, year ended 30 June 2026, unless stated
 
 ## How to use this manual
 
 SDL must change from IAS 1 to IFRS 18 for its financial year beginning 1 July 2027 [IFRS 18 para C1; S.R.O. 2444(I)/2025, p. 1]. This manual takes the finance team through that change: what to do, in what order, and how to prove each piece of work before passing it on. It assumes you know SDL's ledger and IAS 1. It does not assume you have read IFRS 18.
 
-Only presentation and disclosure change [IFRS 18 BC417]. Profit is not remeasured, so one test applies throughout: **if profit for the year moves, there is an error.** What does move is operating profit. On the 2026 figures it falls from 1,845 to 1,665, because interest and dividend income no longer belong in it.
+IFRS 18 governs presentation and disclosure only [IFRS 18 para 1]. Profit is not remeasured, so one test applies throughout: **if profit for the year moves, there is an error.** What does move is operating profit. On the 2026 figures it falls from 1,845 to 1,665, because interest and dividend income no longer belong in it.
 
 Each part opens with a control table giving the action, owner, input, output and completion test for every step. The text below the table explains how to do the work and where it can go wrong. Take the steps in number order, on the dates in Table 1.
 
@@ -72,12 +72,13 @@ The worked figures rest on facts SDL has not yet confirmed. Table 2 shows what c
 |---|---|---|---|
 | Is all of the 450 IAS 12 tax? | Head of Tax | Yes | Any other part becomes an operating expense [IFRS 18 paras 52, 67]: operating profit falls by 10 for each 10 |
 | Are the workers' funds (70) IAS 12 tax? | Head of Tax | No | If all 70 is, operating profit becomes 1,735 [IFRS 18 para 67] |
-| Did the foreign supplier give extended credit? | Procurement | Not indicated | Judge whether the 25 relates to the financing [IFRS 18 para B67]. If so, operating profit becomes 1,690 |
+| Did the foreign supplier give extended credit? | Procurement | Not indicated | Judge whether the 25 relates to the financing. If so, all of it moves, because it cannot be split, and operating profit becomes 1,690 [IFRS 18 para B67] |
 | Is investing in financial assets a main business? | Financial Controller | No | Interest and dividends stay in operating profit, at 1,845 [IFRS 18 paras 56(a), 58] |
 | Were there IAS 36 impairment losses? | Financial Controller | Nil, unconfirmed | They enter the new subtotal and the expenses note (Steps 4.2, 4.4) |
 | Were there IFRS 9 losses on trade receivables? | Credit Control | None given | A material loss needs its own line (Step 3.3) |
 | Is there a partly owned subsidiary? | Company Secretary | None mentioned | Non-controlling interest effects are needed (Step 4.3) |
 | Who receives the investor briefings, and on what terms? | Head of Investor Relations | Investors generally | The measures may fall outside the rules (Step 4.1) |
+| Does SDL routinely brief investors after its accounts are issued? | Head of Investor Relations | Not stated | Earlier briefings must also be checked (Step 4.1) |
 | How does the loan define EBITDA and finance costs? | Treasurer | Unknown | If it follows published operating profit, covenant cover falls from 5.23 to 4.79 (paper, section 4.2) |
 
 Negotiating with the bank is the CFO's action under section 5 of the paper and is outside this manual. On the tax questions, ICAP lists a clarification of its guidance on minimum and final taxes under IAS 12 [ICAP 2025, p. 163]. The Head of Tax should obtain it.
@@ -255,7 +256,7 @@ Compare the facts register with the "Assumed" column of Table 2. If every assump
 
 | Step | Action | Owner | Input | Output | Complete when |
 |---|---|---|---|---|---|
-| 4.1 | List and test public performance measures | Head of Investor Relations | All public communications for the period | Measures list | Financial Controller agrees each answer |
+| 4.1 | List and test public performance measures | Head of Investor Relations | Public communications identified in Step 4.1 | Measures list | Financial Controller agrees each answer |
 | 4.2 | Decide which measures stay | CFO proposes; Audit Committee approves | Measures list; paper, section 4.3 | Signed minute | No retired measure survives in public |
 | 4.3 | Draft the MPM note, if one is needed | Reporting Accountant; Head of Tax | Table 6; tax and ownership data | Note in the form below | No data request remains; amounts agree with Table 6 |
 | 4.4 | Prepare specified expenses by nature | Financial Controller | Asset register, payroll, inventory and impairment records | Table 8 | Each row adds across to its total |
@@ -263,9 +264,11 @@ Compare the facts register with the "Assumed" column of Table 2. If every assump
 
 ### Step 4.1: List and test public performance measures
 
-A management-defined performance measure (MPM) is a subtotal of income and expenses that a company uses publicly outside its financial statements, that conveys management's view of the performance of the company as a whole, and that IFRS does not already specify [IFRS 18 para 117]. Ratios and cash flow measures are not MPMs [IFRS 18 para B116], though a subtotal inside a ratio can be [IFRS 18 para B117].
+A management-defined performance measure (MPM) is a subtotal of income and expenses that a company uses publicly outside its financial statements, that conveys management's view of an aspect of the financial performance of the company as a whole, and that IFRS does not already specify [IFRS 18 para 117]. Ratios and cash flow measures are not MPMs [IFRS 18 para B116], though a subtotal inside a ratio can be [IFRS 18 para B117].
 
 Search written material: press releases, investor presentations and web pages. Oral statements, transcripts and social media posts are excluded [IFRS 18 para B119]. Once a subtotal is used publicly, it is presumed to represent management's view [IFRS 18 para 119].
+
+Check which period to search. Normally it is the period being reported. But if SDL routinely issues its briefings *after* the accounts, use the communications for the previous reporting period instead [IFRS 18 para B121]. For the first IFRS 18 report, that could bring in briefings that still quote EBITDA of the old kind, which is why the decision in Step 4.2 must be on record first.
 
 **Table 7: SDL's measures tested**
 
@@ -279,17 +282,17 @@ Here *t* is the tax on the vehicle gain, a **[data request]**.
 
 ### Step 4.2: Decide which measures stay
 
-The paper recommends replacing EBITDA with the listed subtotal and retiring Adjusted profit after tax. Follow the listed definition exactly: adding back only depreciation and amortisation in a year with an impairment loss could create a new MPM. Change the name too. The IASB avoided the label "EBITDA" for this subtotal because operating profit leaves out investing income [IFRS 18 BC365], and SDL has investing income of 255.
+The paper recommends replacing EBITDA with the listed subtotal and retiring Adjusted profit after tax. Follow the listed definition exactly: adding back only depreciation and amortisation in a year with an impairment loss could create a new MPM. Change the name too. Operating profit leaves out SDL's investing income of 255, so the label "EBITDA" would mislead (paper, section 4.3).
 
 Timing matters. A measure used in earlier periods can be ignored only if there is evidence that it will not be used for the current one [IFRS 18 para B122]. The minute is that evidence, so it should name both measures and the date, 1 July 2027. Investor Relations then clears the old measures from templates, the website and standing presentations. **If both are gone, omit Step 4.3.** One surviving slide brings the note back.
 
 ### Step 4.3: Draft the MPM note
 
-Use this step if a measure survives. One note must cover all MPMs [IFRS 18 para 122]. For each, it gives the reason for using the measure, its calculation, a reconciliation to the nearest IFRS subtotal, the tax and non-controlling interest effects of each reconciling item, and how the tax was determined [IFRS 18 para 123(a)–(e)]. Like the IASB's example, the model below describes the measures and then reconciles them [IFRS 18 IE8]. The wording is suggested, and management must supply the reasons.
+Use this step if a measure survives. One note must cover all MPMs and carry the two statements in the model's first paragraph [IFRS 18 para 122]. For each, it gives the reason for using the measure, its calculation, a reconciliation to the nearest IFRS subtotal, the tax and non-controlling interest effects of each reconciling item, and how the tax was determined [IFRS 18 para 123(a)–(e)]. Like the IASB's example, the model below describes the measures and then reconciles them [IFRS 18 IE8]. The wording is suggested, and management must supply the reasons.
 
 > **Note X. Management-defined performance measures**
 >
-> The Company uses the measures below in its investor communications. They present management's view of the financial performance of the Company as a whole. They may not be comparable with measures of the same name reported by other companies.
+> The Company uses the measures below in its investor communications. They provide management's view of an aspect of the financial performance of the Company as a whole. They are not necessarily comparable with measures that other companies describe in similar terms.
 >
 > *EBITDA* is operating profit plus interest income, dividend income, depreciation and amortisation. Management considers it useful because [management to state].
 >
@@ -318,7 +321,7 @@ Use this step if a measure survives. One note must cover all MPMs [IFRS 18 para 
 
 *Non-controlling interests.* These exist only where a subsidiary is partly owned [IFRS 10 Appendix A]. The 30% associate does not create one. If SDL confirms it has no such subsidiary, the effect is nil.
 
-If SDL later adds, changes or drops an MPM, it must explain the change, its effects and the reasons, and restate comparatives unless impracticable [IFRS 18 para 124].
+In the annual statements, give the same reconciliations for the comparative year [IFRS 18 paras 31–32]. If SDL later adds, changes or drops an MPM, it must explain the change, its effects and the reasons, and restate comparatives unless impracticable [IFRS 18 para 124].
 
 ### Step 4.4: Prepare specified expenses by nature
 
@@ -334,9 +337,9 @@ Because SDL presents expenses by function, one note must give the totals of five
 | IAS 36 impairment losses and reversals | [Data request]; confirm nil | [Data request] | [Data request] | [Data request] | [Data request] | [Data request] |
 | Inventory write-downs and reversals | 45 | 45 | – | – | – | None shown; confirm |
 
-*Depreciation.* Extract the charge by asset and cost centre, then assign each cost centre to a function. SDL pays lease interest, so ask whether the 280 includes depreciation on leased assets and where it is charged. Do not assume that vehicles are the only item in distribution costs.
+*Depreciation.* Extract the charge by asset and cost centre, then assign each cost centre to a function. The total must include depreciation on leased assets [IFRS 18 para 83(a)(i)]. SDL pays lease interest, so it has leases: confirm that the 280 includes this depreciation, and where it is charged. Do not assume that vehicles are the only item in distribution costs.
 
-*Employee benefits.* Start from payroll by department, then add costs recorded outside payroll, such as retirement benefits. Warehouse costs are in cost of sales, so ask whether warehouse staff are too. Settle with the auditors whether any of the 70 for workers' funds is an employee benefit.
+*Employee benefits.* Start from payroll by department, then add costs recorded outside payroll. The total covers all IAS 19 benefits, which include retirement benefits, and any share-based payment to employees [IFRS 18 para 83(a)(iii)]. Warehouse costs are in cost of sales, so ask whether warehouse staff are too. Settle with the auditors whether any of the 70 for workers' funds is an employee benefit.
 
 *Amounts carried in inventory.* The amounts disclosed need not equal the expense for the period. If wages or depreciation are included in the cost of inventory, say so in words and name the asset [IFRS 18 para B84].
 
@@ -382,7 +385,7 @@ The choice that let SDL show these items in operating has been withdrawn [IAS 7 
 | Dividends paid | (300) | Financing | Financing (no change) | IAS 7 para 33A | 0 |
 | **Net effect** | | | | | **+220** |
 
-Use cash amounts, not the profit or loss charge. Dividends received of 40 equal the dividends from listed shares, which suggests that the associate paid none; confirm this.
+Use cash amounts, not the profit or loss charge. Interest paid includes any interest capitalised in the cost of an asset [IAS 7 para 32]; confirm that the 395 does. Dividends received of 40 equal the dividends from listed shares, which suggests that the associate paid none; confirm this.
 
 ### Step 5.3: Prove the result
 
@@ -438,7 +441,7 @@ Repeat Step 4.5 for each period in the last column of Table 11. Include the resu
 
 ### Step 6.3: Make the MPM return
 
-Repeat Step 4.1 every quarter, because a measure used only for an interim period is an MPM in that interim report [IFRS 18 para B120]. If there is one, the full note is required [IAS 34 para 16A(m)]. If not, the Head of Investor Relations signs a nil return (suggested).
+Repeat Step 4.1 every quarter, because a measure that relates only to an interim period can still be an MPM in that interim report [IFRS 18 para B120]. If there is one, the full note is required [IAS 34 para 16A(m)]. If not, the Head of Investor Relations signs a nil return (suggested).
 
 ### Step 6.4: Complete and release the report
 
@@ -460,6 +463,7 @@ The specified expenses note is not required in condensed interim statements, to 
 - [ ] Every fact answered, with evidence (1.2)
 - [ ] Main-business memo agreed with the auditors (1.3)
 - [ ] Ledger tagged and mixed accounts split (2.2)
+- [ ] Timing of investor briefings confirmed, and the right period searched (4.1)
 - [ ] Public measures decided and minuted; old ones removed (4.2)
 
 **Before the September 2027 quarter is published**
@@ -499,14 +503,14 @@ The specified expenses note is not required in condensed interim statements, to 
 | Category | One of the five groups into which income and expenses are sorted | IFRS 18 para 47 |
 | Comparative period | The preceding period, shown beside the current one | IFRS 18 paras 31–32 |
 | Disaggregation | Splitting an item whose parts are not alike | IFRS 18 Appendix A |
-| EBITDA | SDL's own measure: operating profit plus depreciation and amortisation. There is no agreed meaning | IFRS 18 BC363 |
+| EBITDA | SDL's own measure: operating profit plus depreciation and amortisation. Not an IFRS 18 term | Company facts, p. 6 |
 | Expenses by function | Costs grouped by purpose, such as distribution | IFRS 18 paras 78, 82 |
 | Expenses by nature | Costs grouped by type, such as depreciation | IFRS 18 paras 78, 83 |
 | Financing category | Costs of borrowing, and interest on other liabilities such as leases | IFRS 18 paras 59–61 |
 | Indirect method | Arriving at operating cash flow by adjusting operating profit | IAS 7 paras 18(b), 20 |
 | Investing category | Returns from associates, cash, and assets that earn largely on their own | IFRS 18 para 53 |
 | Main business activity | For classification: investing in assets, or financing customers, as a main business | IFRS 18 paras 49–50 |
-| Management-defined performance measure (MPM) | A public profit subtotal of management's own that IFRS does not specify | IFRS 18 para 117, Appendix A |
+| Management-defined performance measure (MPM) | A subtotal of income and expenses that SDL uses publicly to give management's view of performance, and that IFRS does not specify | IFRS 18 para 117, Appendix A |
 | Material information | Information that could reasonably influence users' decisions if omitted, misstated or obscured | IFRS 18 Appendix A |
 | Non-controlling interest | Equity in a subsidiary that does not belong to its parent | IFRS 10 Appendix A |
 | Operating category | Everything that belongs in no other category | IFRS 18 para 52 |
@@ -522,20 +526,19 @@ Paragraph citations are to the IASB's own text of the standards.
 **Primary sources**
 
 1. *IFRS 18 Presentation and Disclosure in Financial Statements*, 2026 edition. IASB, issued April 2024: https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ifrs18.html
-2. *AASB 18 Presentation and Disclosure in Financial Statements*, the Australian reprint of IFRS 18, with transition in Appendix C and the IAS 7 and IAS 34 amendments in Appendix D. Australian Accounting Standards Board, June 2024: https://aasb.gov.au/admin/file/content105/c9/AASB18_06-24.pdf
+2. *AASB 18 Presentation and Disclosure in Financial Statements*, the Australian reprint of IFRS 18 with the same paragraph numbers. Transition is in Appendix C; the IAS 7 and IAS 34 amendments are in Appendix D. Australian Accounting Standards Board, June 2024. Official text, Federal Register of Legislation, F2024L00708: https://www.legislation.gov.au/F2024L00708/asmade/2024-06-20/text/original/epub/OEBPS/document_1/document_1.html
 3. *IAS 7 Statement of Cash Flows*, 2026 edition, as amended by IFRS 18. IASB: https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias7.html
 4. *IAS 34 Interim Financial Reporting*, 2026 edition, as amended by IFRS 18. IASB: https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias34.html
 5. *IAS 8 Basis of Preparation of Financial Statements*, 2026 edition. IASB: https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias8.html
 6. *IFRS 10 Consolidated Financial Statements*, 2026 edition. IASB: https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ifrs10.html
-7. *Basis for Conclusions on IFRS 18*, cited as IFRS 18 BC. IASB, April 2024. Copy hosted by New Zealand's External Reporting Board: https://www.xrb.govt.nz/dmsdocument/6011/
-8. *Illustrative Examples on IFRS 18*, cited as IFRS 18 IE. IASB, 2026 edition: https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ifrs18-ie.html
-9. *S.R.O. 2444(I)/2025, Adoption of IFRS 18 and IFRS 19*. SECP, 12 December 2025, one page. File: SRO-2444-of-2025-Adoption-of-IFRS-18-and-IFRS-19.pdf. Document page: https://www.secp.gov.pk/document/sro-2444-of-2025-adoption-of-ifrs-18-and-ifrs-19/
-10. *Reports of the Boards 2025*, cited as ICAP 2025. Institute of Chartered Accountants of Pakistan, 2025: https://icap.org.pk/view/?add=per%2Ficap%2Fannualreports%2F&file=Reports-of-the-Boards-2025.pdf
+7. *Illustrative Examples on IFRS 18*, cited as IFRS 18 IE. IASB, 2026 edition: https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ifrs18-ie.html
+8. *S.R.O. 2444(I)/2025, Adoption of IFRS 18 and IFRS 19*. SECP, 12 December 2025, one page. File: SRO-2444-of-2025-Adoption-of-IFRS-18-and-IFRS-19.pdf. Document page: https://www.secp.gov.pk/document/sro-2444-of-2025-adoption-of-ifrs-18-and-ifrs-19/
+9. *Reports of the Boards 2025*, cited as ICAP 2025. Institute of Chartered Accountants of Pakistan, 2025: https://icap.org.pk/view/?add=per%2Ficap%2Fannualreports%2F&file=Reports-of-the-Boards-2025.pdf
 
 **Company facts and SDL's judgements**
 
-11. "The Company: Saher Distributors Limited", *Graded Assignment 1: IFRS 18 Transition*, pp. 5–7. ICAP. SDL is fictional.
-12. *IFRS 18 and Saher Distributors Limited: what changes and what to decide*, final draft, 16 December 2026. File: IFRS_18_Paper_SDL.md.
+10. "The Company: Saher Distributors Limited", *Graded Assignment 1: IFRS 18 Transition*, pp. 5–7. ICAP. SDL is fictional.
+11. *IFRS 18 and Saher Distributors Limited: what changes and what to decide*, final draft, 16 December 2026. File: IFRS_18_Paper_SDL.md.
 
 ## What I could not verify
 
@@ -548,8 +551,10 @@ Paragraph citations are to the IASB's own text of the standards.
 
 **Limits on the sources**
 
-- Web sources were read through a tool that returns summaries, not full wording. Check the text before quoting any paragraph in SDL's accounts.
-- SECP's document page opened but does not show the text. The S.R.O. was read in the PDF kept with the paper.
+- The paragraphs of IFRS 18 cited here, and the IAS 7 and IAS 34 paragraphs that it amends, were checked against the full text of AASB 18. Where that text says AASB 101, 107, 108 or 134, read IAS 1, 7, 8 or 34.
+- IAS 8 paras 30–31, IAS 34 paras 11, 16A(a) and 20(d), IFRS 10 Appendix A and IFRS 18 IE8 were read only as summaries of the IASB's web pages. Check their wording before relying on it.
+- The AASB's own PDF address stopped opening the standard when its website moved, so the legislation register is cited instead.
+- SECP's document page opened on 16 December 2026 but does not show the text. The S.R.O. was read in the PDF kept with the paper.
 - ICAP's report names the tax clarification but does not give its content.
 - No source used here gives filing deadlines for annual or quarterly reports.
 
