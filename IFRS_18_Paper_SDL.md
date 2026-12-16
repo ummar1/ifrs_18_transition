@@ -61,14 +61,14 @@ The test is when a year *begins*, not when it ends [IFRS 18 para C1; S.R.O. 2444
 - **Year beginning 1 July 2027:** the first to begin after that date, so it is the **first IFRS 18 year** (to 30 June 2028).
 - **Comparative:** the one preceding year [IFRS 18 paras 31–32], **1 July 2026 to 30 June 2027**. SDL will publish it under IAS 1 first, then restate it.
 
-The first IFRS 18 report is therefore a quarterly one, not the 2028 annual report. Interim reports in the first year must use the new headings and subtotals [IFRS 18 para C4], and reconcile each line for the comparative periods [IFRS 18 para C5].
+The first IFRS 18 report is therefore a quarterly one, not the 2028 annual report. Interim reports in the first year must use the new headings and subtotals [IFRS 18 para C4], and reconcile each line for the comparative periods [IFRS 18 para C5]. From the second quarter on, that means the quarter as well as the year to date [IAS 34 para 20(b); IFRS 18 para C5].
 
 | Report | What IFRS 18 requires | Comparative SDL must restate | Is the data already recorded? |
 |---|---|---|---|
 | Year to 30 June 2027 | Still IAS 1, but disclose the expected effect of IFRS 18 [IAS 8 paras 30–31] | None | Not applicable |
 | **Quarter to 30 September 2027** | **First IFRS 18 report** | Quarter to 30 September 2026 | **Yes, on the old basis** |
-| Half year to 31 December 2027 | New format and reconciliation | Half year to 31 December 2026 | Closes in two weeks |
-| Nine months to 31 March 2028 | New format and reconciliation | Nine months to 31 March 2027 | No |
+| Half year to 31 December 2027 | New format and reconciliation | Quarter and half year to 31 December 2026 | Closes in two weeks |
+| Nine months to 31 March 2028 | New format and reconciliation | Quarter and nine months to 31 March 2027 | No |
 | Year to 30 June 2028 | First annual IFRS 18 statements | Year to 30 June 2027 | Partly |
 
 An opening balance sheet at 1 July 2026 is also needed if the change has a material effect on it [IFRS 18 paras 37–38]. In my judgement it will not: every change found here is in the statement of profit or loss or the cash flow statement.
@@ -125,7 +125,7 @@ Operating profit, profit before financing and income taxes, and profit or loss a
 
 An MPM is a subtotal of income and expenses that a company uses in public communications outside its financial statements, that gives management's view of the performance of the whole company, and that IFRS does not already specify [IFRS 18 para 117]. A subtotal used publicly is presumed to give management's view [IFRS 18 para 119].
 
-Each MPM needs an explanation, its calculation, a reconciliation to the nearest IFRS subtotal, and the tax effect of each reconciling item, all in one note [IFRS 18 paras 122–123]. The note must also say that the measures may not be comparable with those of other companies [IFRS 18 para 122]. Interim reports need the same note [IAS 34 para 16A(m)], but only for measures used for that interim period [IFRS 18 para B120]. Section 4.3 tests SDL's measures.
+Each MPM needs an explanation, its calculation, a reconciliation to the nearest IFRS subtotal, and the effect of each reconciling item on tax and on non-controlling interests, all in one note [IFRS 18 paras 122–123]. The note must also say that the measures may not be comparable with those of other companies [IFRS 18 para 122]. Interim reports need the same note [IAS 34 para 16A(m)], but only for measures used for that interim period [IFRS 18 para B120]. Section 4.3 tests SDL's measures.
 
 ### 3.4 Grouping and splitting
 
@@ -263,9 +263,12 @@ Both are opening positions, not agreed terms. The 3.66 works only for case 1 and
 | Nearest IFRS subtotal [IFRS 18 para 123(c)] | New subtotal: 1,965 | Profit for the year: 1,060 |
 | Reconciling items | Interest income +140; dividends +40 | Vehicle disposal gain (30) |
 | Tax effect [IFRS 18 para 123(d)] | To be settled with SDL | + *t*, to be settled with SDL |
+| Non-controlling interest effect [IFRS 18 para 123(d)] | To be settled with SDL | To be settled with SDL |
 | **Measure** | **2,145** | **1,030 + *t*** |
 
 Here *t* is the tax on the gain. SDL may work it out at the statutory rate, by a pro rata share of its tax, or by a more appropriate method [IFRS 18 para B141].
+
+SDL's statement will not show the 1,965, so the note must also reconcile it to a subtotal that is shown: 1,965 − 280 − 20 = 1,665, if impairment is nil [IFRS 18 para B140]. The facts mention no partly owned subsidiary. If SDL confirms there is none, the non-controlling interest effect is nil.
 
 **Recommendation on EBITDA: switch to the new subtotal.** Keeping 2,145 preserves continuity, but costs a note for every period it is used. The name should change too: the IASB avoided "EBITDA" for this subtotal because operating profit leaves out investing income [IFRS 18 BC365], and accepts the label where there is none [IFRS 18 BC366]. SDL has 255 (75 + 140 + 40). Inventory write-downs of 45 must not be added back, because they are reported separately under IAS 2 [IFRS 18 para 83(a)(v)], not as IAS 36 impairment.
 
@@ -326,7 +329,7 @@ Owners are suggested, because the facts do not name SDL's officers.
 | 5 | Split depreciation and employee benefits by function line, and identify any receivables impairment (IFRS 9) and any amounts outside operating lines | Financial Controller | 28 February 2027 | Needed for the note on expenses by nature and for the separate impairment line | Totals agree to 280 and 1,150 on 2026 data |
 | 6 | Settle the tax and supplier points: what the 450 and 70 are, the tax on the disposal gain, and the supplier's credit terms | Head of Tax, with the auditors | 28 February 2027 | Table 5. Comments on the IASB proposal close on 9 April 2027 [ED/2026/2, p. 8] | Auditors agree in writing |
 | 7 | Confirm three facts: IAS 36 impairment is nil; evidence supports the main-business conclusion; who receives the investor briefings, and on what terms | Financial Controller and Head of Investor Relations | 28 February 2027 | The MPM and cash flow conclusions depend on them | One-page memo, agreed with the auditors |
-| 8 | Prepare the half year to 31 December 2026 on both bases, including cash flows | Financial Controller | 31 March 2027 | Tests the process and gives the comparative for December 2027 | Auditors have reviewed it |
+| 8 | Prepare the half year to 31 December 2026, and the two quarters in it, on both bases, including cash flows | Financial Controller | 31 March 2027 | Tests the process and gives the comparative for December 2027 | Auditors have reviewed it |
 | 9 | Disclose the expected effect in the 2027 annual report, and brief investors with Table 2 and the wording in section 4.3 | CFO and Head of Investor Relations | With the 2027 annual report, before the September 2027 quarter is published | Required by IAS 8 paras 30–31, and stops a lower operating profit being read as weaker trading | Report and briefing are published |
 
 **Actions 2 and 3 work together.** SDL will still calculate 2,145, but only in its private compliance certificate to the bank. In my view that is not a public communication [IFRS 18 para B119]. If the loan is non-current and the covenant is tested within 12 months, the notes must describe the covenant [IFRS 18 para B106]. That note can state the bank's formula, because it is inside the financial statements.
@@ -364,6 +367,7 @@ Paragraph citations are to the IASB's own text of the standards.
 
 - The loan agreement's definitions of EBITDA and finance costs, its accounting basis and its test dates.
 - The tax on the vehicle disposal gain. Adjusted profit after tax is therefore shown as a formula.
+- Whether SDL has any subsidiary with non-controlling interests.
 - Whether all of the 450 is IAS 12 tax, and what makes up the 70 for workers' funds.
 - Whether the foreign supplier gave extended credit.
 - Depreciation and employee benefits by function, and any part of them outside operating lines.

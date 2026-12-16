@@ -19,7 +19,6 @@
 
 - **[DATA REQUEST]**: SDL's facts do not give this figure. Ask for it. Never estimate it.
 - **(suggested)**: good practice or a planning date, not a rule.
-- **Added to the paper**: a requirement of the standards that the paper does not spell out. It changes none of the paper's figures.
 
 **Owners.** The facts do not name SDL's officers, so roles are suggested. The Reporting Accountant prepares the work; the Financial Controller reviews it.
 
@@ -297,7 +296,7 @@ An MPM is a subtotal of income and expenses that SDL uses in public communicatio
 | Less gain on disposal of vehicles | (30) | Gain on disposal of vehicles | + *t* [DATA REQUEST] | [DATA REQUEST] |
 | **Adjusted profit after tax** | **1,030 + *t*** | | | |
 
-**Added to the paper.** The 1,965 is not a line in SDL's statement. Where the starting subtotal is not presented, you must also reconcile it to one that is; tax and non-controlling interest effects are not needed for this second step [IFRS 18 para B140]. *Working:* operating profit 1,665 + depreciation 280 + amortisation 20 + IAS 36 impairment [DATA REQUEST: confirm nil] = 1,965.
+**A second step.** The 1,965 is not a line in SDL's statement. Where the starting subtotal is not presented, you must also reconcile it to one that is; tax and non-controlling interest effects are not needed for this second step [IFRS 18 para B140]. *Working:* operating profit 1,665 + depreciation 280 + amortisation 20 + IAS 36 impairment [DATA REQUEST: confirm nil] = 1,965.
 
 ### Step 4.5: Add the tax and non-controlling interest effects
 
@@ -307,7 +306,7 @@ An MPM is a subtotal of income and expenses that SDL uses in public communicatio
 - **Output:** The last two columns above. At the statutory rate, *t* = 30 × the rate that applies to the gain.
 - **Done when:** No [DATA REQUEST] remains and the auditors have agreed the method.
 
-**Added to the paper.** The paper covers the tax effect but not the non-controlling interest effect. SDL's facts mention no partly owned subsidiary. If SDL confirms there is none, enter nil and say why. The 30% associate does not create one, because a non-controlling interest is equity in a *subsidiary* [IFRS 10 Appendix A].
+**Non-controlling interests.** SDL's facts mention no partly owned subsidiary. If SDL confirms there is none, enter nil and say why. The 30% associate does not create one, because a non-controlling interest is equity in a *subsidiary* [IFRS 10 Appendix A].
 
 ### Step 4.6: Assemble the note
 
@@ -463,7 +462,7 @@ Restate the comparative cash flow statement the same way. Paras C3 and C5 requir
 | Half year to 31 December 2027 | Quarter and half year | Quarter and half year to 31 December 2026 |
 | Nine months to 31 March 2028 | Quarter and nine months | Quarter and nine months to 31 March 2027 |
 
-**Added to the paper.** The paper's table lists only the year-to-date comparatives. Interim statements of profit or loss also need the current quarter and its comparative [IAS 34 para 20(b)], and the reconciliation covers both [IFRS 18 para C5]. Plan for five restated interim periods, not three.
+**Two sets of columns from the second quarter.** Interim statements of profit or loss need the current quarter as well as the year to date, each with its comparative [IAS 34 para 20(b)], and the reconciliation covers both [IFRS 18 para C5]. Plan for five restated interim periods, not three.
 
 ### Step 6.1: Build the new statement format
 
