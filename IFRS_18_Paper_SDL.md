@@ -1,7 +1,7 @@
 # IFRS 18 and Saher Distributors Limited: what changes and what to decide
 
 **For:** Chief Financial Officer, Saher Distributors Limited (SDL)
-**Date:** 16 December 2026 (third draft)
+**Date:** 16 December 2026 (fourth draft)
 **Amounts:** Rs million, year ended 30 June 2026, unless stated
 
 ## Summary
@@ -17,7 +17,7 @@
 
 The 180 is interest income of 140 and dividends of 40. Both move out of operating profit into a new investing category.
 
-**The covenant is still met, with less room.** Cover falls to 4.79 only if the loan agreement follows published operating profit. Under the other two likely wordings it does not move (section 4.2).
+**The covenant is still met, with less room.** Cover falls to 4.79 only if the loan agreement follows published operating profit. Under the other two wordings tested, it does not move (section 4.2).
 
 **The first IFRS 18 year is 1 July 2027 to 30 June 2028. Its comparative, 1 July 2026 to 30 June 2027, is already running.** The 2026 year used here is neither; it is an illustration.
 
@@ -27,7 +27,7 @@ The 180 is interest income of 140 and dividends of 40. Both move out of operatin
 2. **EBITDA:** replace it in public reports with "operating profit before depreciation and amortisation" (1,965).
 3. **Adjusted profit after tax:** retire it, and show the vehicle disposal gain on its own line instead.
 
-Decisions 2 and 3 spare SDL a reconciliation note in every annual and quarterly report.
+Decisions 2 and 3 spare SDL a reconciliation note in each annual or quarterly report whose results it briefs investors on.
 
 ## 1. Why IFRS 18 exists, when it applies and its status in Pakistan
 
@@ -49,13 +49,13 @@ The change affects presentation and disclosure only [IFRS 18 BC417], which is wh
 
 ### Status in Pakistan
 
-IFRS 18 is adopted. The Securities and Exchange Commission of Pakistan (SECP) replaced IAS 1 with IFRS 18 for annual periods beginning on or after 1 January 2027, in a notification dated 12 December 2025 [S.R.O. 2444(I)/2025, main paragraph]. The Institute of Chartered Accountants of Pakistan (ICAP) had approved the same date in August 2025 and recommended the standard to SECP [ICAP 2025, p. 163].
+IFRS 18 is adopted. The Securities and Exchange Commission of Pakistan (SECP) replaced IAS 1 with IFRS 18 for annual periods beginning on or after 1 January 2027, in a notification dated 12 December 2025 [S.R.O. 2444(I)/2025, p. 1]. The Institute of Chartered Accountants of Pakistan (ICAP) had approved the same date in August 2025 and recommended the standard to SECP [ICAP 2025, p. 163].
 
-The notification says nothing about early application [S.R.O. 2444(I)/2025, main paragraph and proviso]. SDL should not plan on it without asking SECP.
+The notification says nothing about early application [S.R.O. 2444(I)/2025, p. 1]. SDL should not plan on it without asking SECP. The same notification adopts IFRS 19, which offers simplified disclosures [ICAP 2025, p. 163], but only for unlisted subsidiaries [S.R.O. 2444(I)/2025, p. 1]. SDL is listed, so it must follow IFRS 18 in full.
 
 ## 2. When IFRS 18 first applies to SDL
 
-The test is when a year *begins*, not when it ends [IFRS 18 para C1; S.R.O. 2444(I)/2025, main paragraph].
+The test is when a year *begins*, not when it ends [IFRS 18 para C1; S.R.O. 2444(I)/2025, p. 1].
 
 - **Year beginning 1 July 2026:** before 1 January 2027, so IAS 1 still applies.
 - **Year beginning 1 July 2027:** the first to begin after that date, so it is the **first IFRS 18 year** (to 30 June 2028).
@@ -107,7 +107,7 @@ Three items could change once facts are settled with SDL. Table 5 shows the effe
 
 **Exchange loss (F).** If the supplier gave extended credit, SDL must judge whether the loss relates to the purchase (operating) or to the interest (financing) [IFRS 18 para B67]. The facts mention only an amount owed, so operating follows.
 
-**Workers' funds (E).** They would leave operating profit only if they were IAS 12 taxes. SDL's present treatment says they are not.
+**Workers' funds (E).** They would leave operating profit only if they were IAS 12 taxes [IFRS 18 para 67]. SDL's present treatment says they are not.
 
 **Taxation (450).** Any part that is a minimum or final tax outside IAS 12 would be an operating expense [IFRS 18 paras 52, 67]. I have kept all 450 in income taxes, as SDL reports it. ICAP lists a clarification of its guidance on these taxes [ICAP 2025, p. 163], so SDL should check.
 
@@ -123,7 +123,7 @@ Operating profit, profit before financing and income taxes, and profit or loss a
 
 An MPM is a subtotal of income and expenses that a company uses in public communications outside its financial statements, that gives management's view of the performance of the whole company, and that IFRS does not already specify [IFRS 18 para 117]. A subtotal used publicly is presumed to give management's view [IFRS 18 para 119].
 
-Each MPM needs an explanation, its calculation, a reconciliation to the nearest IFRS subtotal, and the tax effect of each reconciling item, all in one note [IFRS 18 paras 122–123]. Interim reports need the same [IAS 34 para 16A(m)]. Section 4.3 tests SDL's measures.
+Each MPM needs an explanation, its calculation, a reconciliation to the nearest IFRS subtotal, and the tax effect of each reconciling item, all in one note [IFRS 18 paras 122–123]. The note must also say that the measures may not be comparable with those of other companies [IFRS 18 para 122]. Interim reports need the same note [IAS 34 para 16A(m)], but only for measures used for that interim period [IFRS 18 para B120]. Section 4.3 tests SDL's measures.
 
 ### 3.4 Grouping and splitting
 
@@ -139,6 +139,11 @@ SDL may keep presenting expenses by function [IFRS 18 para 78]. It must then spl
 | Impairment losses | Not given | Not given | Confirm nil |
 | Inventory write-downs | 45 | Cost of sales | None |
 
+Two further points follow from presenting by function:
+
+- SDL must describe in words what each function line contains [IFRS 18 para 82(b)].
+- Impairment losses on trade receivables normally need their own line [IFRS 18 paras 23, 75(b)(ii)]. The facts give none, yet SDL sells to retailers and wholesalers. If a material loss sits inside distribution or administrative expenses, it should be shown separately. Operating profit would not change.
+
 ### 3.5 Cash flow statement (IAS 7)
 
 The choices SDL uses today are withdrawn [IAS 7 paras 33–34, deleted]. Interest paid becomes financing, and interest and dividends received become investing [IAS 7 para 34A]. Dividends paid stay in financing [IAS 7 para 33A]. The indirect method starts from operating profit [IAS 7 para 18(b)]: 1,665 instead of 1,510.
@@ -151,7 +156,9 @@ The choices SDL uses today are withdrawn [IAS 7 paras 33–34, deleted]. Interes
 | Dividends paid | (300) | Financing | No change | 0 |
 | **Net effect** | | | | **+220** |
 
-Operating cash flow rises by 220 and investing by 175; financing falls by 395. Total cash is the same, so SDL should not present the 220 as better cash generation.
+*Working:* operating 395 − 135 − 40 = +220; investing 135 + 40 = +175; financing −395; total 220 + 175 − 395 = 0.
+
+Operating cash flow looks 220 better, but nothing has improved. Total cash is the same, and SDL should say so when it reports the figure.
 
 ## 4. SDL restated, and the effect on EBITDA, the covenant and briefings
 
@@ -192,11 +199,13 @@ Letters refer to Table 1. Leaving out the bold subtotals, the "Moved" column add
 - Profit before financing and income taxes: 1,665 + 75 + 140 + 40 = 1,920.
 - Profit before taxation: 1,920 − 350 − 60 = 1,510.
 
+Table 2 is also the model for the line-by-line reconciliation that SDL must publish for its comparative periods [IFRS 18 paras C3, C5].
+
 The new operating profit excludes treasury income. Interest rates on SDL's deposits will no longer flatter or depress it.
 
 ### 4.2 EBITDA and the covenant
 
-IFRS 18 does not define EBITDA, because the IASB found no agreement on what it represents [IFRS 18 BC363]. The covenant effect therefore depends on the wording of the loan agreement, which is to be settled with SDL. Table 3 covers the three likely cases.
+IFRS 18 does not define EBITDA, because the IASB found no agreement on what it represents [IFRS 18 BC363]. The covenant effect therefore depends on the wording of the loan agreement, which is to be settled with SDL. Table 3 tests three common ways of defining it. The choice of cases is mine, not a reading of SDL's agreement.
 
 **Table 3: EBITDA and covenant cover, before and after IFRS 18**
 
@@ -208,7 +217,13 @@ Finance costs are 410, so the minimum EBITDA is 4 × 410 = 1,640.
 | **Case 2:** today's formula, with accounting policies fixed when the loan was signed | 2,145 | 2,145 | 5.23 | 5.23 | 505 |
 | **Case 3:** profit before taxation + finance costs + D&A | 1,510 + 410 + 300 = 2,220 | 2,220 | 5.41 | 5.41 | 580 |
 
-**Only case 1 moves.** Its headroom falls by 36% although the business is the same. Before IFRS 18, EBITDA could fall by 23.5% before a breach; afterwards, by 16.5%.
+*Working:*
+
+- Cover: 2,145 ÷ 410 = 5.23; 1,965 ÷ 410 = 4.79; 2,220 ÷ 410 = 5.41.
+- Headroom: 2,145 − 1,640 = 505; 1,965 − 1,640 = 325; 2,220 − 1,640 = 580.
+- Cushion, or the fall in EBITDA that would reach the minimum: 505 ÷ 2,145 = 23.5%; 325 ÷ 1,965 = 16.5%.
+
+**Only case 1 moves.** Its headroom falls by 36% (180 ÷ 505) although the business is the same, and its cushion falls from 23.5% to 16.5%. If the covenant is tested quarterly, the first test on the new figures is at 30 September 2027; if yearly, at 30 June 2028.
 
 **Why act when SDL still passes?** A breach by the reporting date that makes a long-term loan repayable on demand turns it into a current liability, even if the bank waives it after year end [IFRS 18 para B102]. The IASB itself expected covenants to need renegotiating [IFRS 18 BC415(a)]. SDL will negotiate better while it is compliant.
 
@@ -246,6 +261,10 @@ Here *t* is the tax on the gain. SDL may work it out at the statutory rate, by a
 
 **Recommendation on Adjusted profit after tax: retire it.** It adjusts for one item of 30, which Table 2 already shows on its own line. Act before the first IFRS 18 report: dropping a measure after it has appeared in the note requires an explanation and restated comparatives [IFRS 18 para 124].
 
+**What investors will see, and what to tell them.** Operating profit falls by 9.8% (180 ÷ 1,845) and operating cash flow rises by 220, with no change in trading. SDL could say:
+
+> "From 1 July 2027 we report under IFRS 18. On our 2026 figures, operating profit would be Rs 1,665 million instead of Rs 1,845 million, because interest and dividend income of Rs 180 million is now shown below it. Profit for the year, total cash and our trading are unchanged."
+
 ### 4.4 What the open points could do to the numbers
 
 **Table 5: effect of each open point, taken one at a time (covenant on case 1)**
@@ -259,6 +278,13 @@ Here *t* is the tax on the gain. SDL may work it out at the statutory rate, by a
 | Part of the 450 is outside IAS 12: for each 10 | (10) | (10) | (0.02) |
 | Covenant finance costs exclude lease interest (350) | 1,665 | 1,965 | 5.61 |
 
+*Working:*
+
+- Supplier credit: 1,665 + 25 = 1,690; + 300 = 1,990; ÷ 410 = 4.85, or ÷ (410 + 25) = 4.57.
+- Workers' funds: 1,665 + 70 = 1,735; + 300 = 2,035; ÷ 410 = 4.96.
+- Tax: 10 ÷ 410 = 0.02 for each 10. Headroom of 325 sets the limit.
+- Lease interest: 410 − 60 = 350; 1,965 ÷ 350 = 5.61.
+
 None of these alone breaches the covenant. On the tax point, more than 325 of the 450 would have to move. Either tax point would also change profit before taxation, but not profit for the year.
 
 ## 5. Recommendations
@@ -271,10 +297,10 @@ Owners are suggested, because the facts do not name SDL's officers.
 | 2 | Agree case 2 with the bank; fall back to a 3.66 minimum | CFO | Request by 31 January 2027; signed by 30 June 2027 | Protects 180 of headroom before 1 July 2027 | Letter or amendment is signed |
 | 3 | Approve the two changes to public measures, effective 1 July 2027, and minute that the old ones will not be used for later periods | CFO proposes; Audit Committee approves | 31 March 2027 | Avoids the MPM note. The minute matters because earlier briefings can count unless evidence shows the measure has ended [IFRS 18 paras B121–B122] | Minute is signed |
 | 4 | Set up ledger codes for items A to I, and recode July to December 2026 | Financial Controller | 31 January 2027 | The comparative year is almost half over | Recoded half year agrees to the half-year accounts |
-| 5 | Split depreciation and employee benefits by function line | Financial Controller | 28 February 2027 | Needed for the note on expenses by nature | Totals agree to 280 and 1,150 on 2026 data |
+| 5 | Split depreciation and employee benefits by function line, and identify any impairment of receivables | Financial Controller | 28 February 2027 | Needed for the note on expenses by nature and for the separate impairment line | Totals agree to 280 and 1,150 on 2026 data |
 | 6 | Settle the tax and supplier points: what the 450 and 70 are, the tax on the disposal gain, and the supplier's credit terms | Head of Tax, with the auditors | 28 February 2027 | Table 5. Comments on the IASB proposal close on 9 April 2027 [ED/2026/2, p. 8] | Auditors agree in writing |
 | 7 | Prepare the half year to 31 December 2026 on both bases, including cash flows | Financial Controller | 31 March 2027 | Tests the process and gives the comparative for December 2027 | Auditors have reviewed it |
-| 8 | Disclose the expected effect in the 2027 annual report, and brief investors with a one-page Table 2 | CFO and Head of Investor Relations | With the 2027 annual report, before the September 2027 quarter is published | Required by IAS 8 paras 30–31, and stops a lower operating profit being read as weaker trading | Report and briefing are published |
+| 8 | Disclose the expected effect in the 2027 annual report, and brief investors with Table 2 and the wording in section 4.3 | CFO and Head of Investor Relations | With the 2027 annual report, before the September 2027 quarter is published | Required by IAS 8 paras 30–31, and stops a lower operating profit being read as weaker trading | Report and briefing are published |
 
 **Actions 2 and 3 work together.** SDL will still calculate 2,145, but only in its private compliance certificate to the bank. In my view that is not a public communication [IFRS 18 para B119]. If the loan is non-current and the covenant is tested within 12 months, the notes must describe the covenant [IFRS 18 para B106]. That note can state the bank's formula, because it is inside the financial statements.
 
@@ -293,7 +319,7 @@ Paragraph citations are to the IASB's own text of the standards.
 5. *Basis for Conclusions on IFRS 18*, cited as IFRS 18 BC. IASB, April 2024. Read in the copy hosted by New Zealand's External Reporting Board: https://www.xrb.govt.nz/dmsdocument/6011/
 6. *Illustrative Examples on IFRS 18*, cited as IFRS 18 IE. IASB, 2026 edition: https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ifrs18-ie.html
 7. *IFRS 18 Presentation and Disclosure in Financial Statements*, standard page (confirms the effective date). IFRS Foundation, accessed 16 December 2026: https://www.ifrs.org/issued-standards/list-of-standards/ifrs-18-presentation-and-disclosure-in-financial-statements/
-8. *S.R.O. 2444(I)/2025, Adoption of IFRS 18 and IFRS 19*. SECP, 12 December 2025. Document page: https://www.secp.gov.pk/document/sro-2444-of-2025-adoption-of-ifrs-18-and-ifrs-19/. Direct link: https://www.secp.gov.pk/ur/document/sro-2444-of-2025-adoption-of-ifrs-18-and-ifrs-19/?ind=1766035210506&filename=SRO-2444-of-2025-Adoption-of-IFRS-18-and-IFRS-19.pdf&wpdmdl=63251&refresh=6b221e7d19f4c1797398141
+8. *S.R.O. 2444(I)/2025, Adoption of IFRS 18 and IFRS 19*. SECP, 12 December 2025, one page. File: SRO-2444-of-2025-Adoption-of-IFRS-18-and-IFRS-19.pdf. Document page: https://www.secp.gov.pk/document/sro-2444-of-2025-adoption-of-ifrs-18-and-ifrs-19/. Direct link: https://www.secp.gov.pk/ur/document/sro-2444-of-2025-adoption-of-ifrs-18-and-ifrs-19/?ind=1766035210506&filename=SRO-2444-of-2025-Adoption-of-IFRS-18-and-IFRS-19.pdf&wpdmdl=63251&refresh=6b221e7d19f4c1797398141
 9. *Reports of the Boards 2025*, cited as ICAP 2025. Institute of Chartered Accountants of Pakistan, 2025: https://icap.org.pk/view/?add=per%2Ficap%2Fannualreports%2F&file=Reports-of-the-Boards-2025.pdf
 10. *IASB Update*, Agenda Paper 1A. IASB, November 2026: https://www.ifrs.org/content/dam/ifrs/meetings/2026/november/gpf/ap1a-iasb-update.pdf
 11. *Exposure Draft IASB/ED/2026/2, Presentation of Tax Charges that Substitute for Income Taxes: Proposed amendments to IFRS 18*, cited as ED/2026/2. IASB, December 2026: https://www.ifrs.org/content/dam/ifrs/project/presentation-of-tax-charges-that-substitute-for-income-taxes/ed-iasb-2026-2-presentation-tax-charges.pdf
@@ -311,12 +337,12 @@ Paragraph citations are to the IASB's own text of the standards.
 - The tax on the vehicle disposal gain. Adjusted profit after tax is therefore shown as a formula.
 - Whether all of the 450 is IAS 12 tax, and what makes up the 70 for workers' funds.
 - Whether the foreign supplier gave extended credit.
-- Depreciation and employee benefits by function, and whether there were impairment losses.
+- Depreciation and employee benefits by function, and whether there were impairment losses, including on trade receivables.
 
 **Limits on the sources**
 
-- The S.R.O. has no clause numbers and showed no page numbers, so it is cited by paragraph. The SECP site did not open in my live tests on 16 December 2026; I read a stored copy of SECP's own document.
-- I read the sources as text extracts, not page images. Page and slide numbers come from that text.
+- The S.R.O. was read in full from SECP's own one-page PDF. The SECP links did not open in live tests on 16 December 2026, so a copy is kept with this paper.
+- I read the other sources as text extracts, not page images. Page and slide numbers come from that text.
 - I read the cited paragraphs of IFRS 18 in full in its Australian reprint, AASB 18, and checked each against extracts of the IASB's text.
 - The Basis for Conclusions is the IASB's document, read in a copy hosted by New Zealand's External Reporting Board.
 - For the June 2026 amendments to IAS 28, I relied on the IASB's slides.
