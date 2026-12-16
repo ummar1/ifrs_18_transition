@@ -123,7 +123,7 @@ Operating profit, profit before financing and income taxes, and profit or loss a
 
 ### 3.3 Management-defined performance measures (MPMs)
 
-An MPM is a subtotal of income and expenses that a company uses in public communications outside its financial statements, that gives management's view of the performance of the whole company, and that IFRS does not already specify [IFRS 18 para 117]. A subtotal used publicly is presumed to give management's view [IFRS 18 para 119].
+An MPM is a subtotal of income and expenses that a company uses in public communications outside its financial statements, that gives management's view of an aspect of the financial performance of the company as a whole, and that IFRS does not already specify [IFRS 18 para 117]. A subtotal used publicly is presumed to give management's view [IFRS 18 para 119].
 
 Each MPM needs an explanation, its calculation, a reconciliation to the nearest IFRS subtotal, and the effect of each reconciling item on tax and on non-controlling interests, all in one note [IFRS 18 paras 122–123]. The note must also say that the measures may not be comparable with those of other companies [IFRS 18 para 122]. Interim reports need the same note [IAS 34 para 16A(m)], but only for measures used for that interim period [IFRS 18 para B120]. Section 4.3 tests SDL's measures.
 
@@ -245,7 +245,7 @@ Both are opening positions, not agreed terms. The 3.66 works only for case 1 and
 |---|---|---|---|
 | Subtotal of income and expenses? [IFRS 18 para 117] | Yes | Yes | Yes |
 | Used in public communications? [IFRS 18 para 117(a)] | Yes, in briefings | If adopted | Yes, in briefings |
-| Management's view of the whole company? [IFRS 18 paras 117(b), 119] | Presumed | Presumed | Presumed |
+| Management's view of an aspect of the whole company's performance? [IFRS 18 paras 117(b), 119] | Presumed | Presumed | Presumed |
 | Not already specified by IFRS? [IFRS 18 para 117(c)] | Yes: it includes 180 of investing income | **No: it is on the list** [IFRS 18 para 118(b)] | Yes: it leaves out a gain |
 | **Conclusion** | **MPM, if the briefings are public** | **Not an MPM, if it follows para 118(b) in full** | **MPM, if the briefings are public** |
 
@@ -346,7 +346,7 @@ Paragraph citations are to the IASB's own text of the standards.
 2. *IAS 7 Statement of Cash Flows*, 2026 edition, as amended by IFRS 18. IASB: https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias7.html
 3. *IAS 34 Interim Financial Reporting*, 2026 edition, as amended by IFRS 18. IASB: https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias34.html
 4. *IAS 8 Basis of Preparation of Financial Statements*, 2026 edition. IASB: https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias8.html
-5. *Basis for Conclusions on IFRS 18*, cited as IFRS 18 BC. IASB, April 2024. Read in the copy hosted by New Zealand's External Reporting Board: https://www.xrb.govt.nz/dmsdocument/6011/
+5. *Basis for Conclusions on IFRS 18*, cited as IFRS 18 BC. IASB, April 2024. Read in a stored copy of the version hosted by New Zealand's External Reporting Board, which is no longer online.
 6. *Illustrative Examples on IFRS 18*, cited as IFRS 18 IE. IASB, 2026 edition: https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ifrs18-ie.html
 7. *IFRS 18 Presentation and Disclosure in Financial Statements*, standard page (confirms the effective date). IFRS Foundation, accessed 16 December 2026: https://www.ifrs.org/issued-standards/list-of-standards/ifrs-18-presentation-and-disclosure-in-financial-statements/
 8. *S.R.O. 2444(I)/2025, Adoption of IFRS 18 and IFRS 19*. SECP, 12 December 2025, one page. File: SRO-2444-of-2025-Adoption-of-IFRS-18-and-IFRS-19.pdf. Document page: https://www.secp.gov.pk/document/sro-2444-of-2025-adoption-of-ifrs-18-and-ifrs-19/. Direct link: https://www.secp.gov.pk/ur/document/sro-2444-of-2025-adoption-of-ifrs-18-and-ifrs-19/?ind=1766035210506&filename=SRO-2444-of-2025-Adoption-of-IFRS-18-and-IFRS-19.pdf&wpdmdl=63251&refresh=6b221e7d19f4c1797398141
@@ -376,10 +376,10 @@ Paragraph citations are to the IASB's own text of the standards.
 
 **Limits on the sources**
 
-- The S.R.O. was read in full from SECP's own one-page PDF. The SECP links did not open in live tests on 16 December 2026, so a copy is kept with this paper.
+- The S.R.O. was read in full from SECP's own one-page PDF. SECP's document page opened on 16 December 2026 after failing in earlier tests that day. It does not show the text, and the direct link was not retested, so a copy is kept with this paper.
 - I read the other sources as text extracts, not page images. Page and slide numbers come from that text.
 - I read the cited paragraphs of IFRS 18 in full in its Australian reprint, AASB 18, and checked each against extracts of the IASB's text.
-- The Basis for Conclusions is the IASB's document, read in a copy hosted by New Zealand's External Reporting Board.
+- The Basis for Conclusions is the IASB's document. It was read from a stored copy of the version hosted by New Zealand's External Reporting Board. That link returned "page not found" on 16 December 2026, so no address is given.
 - For the June 2026 amendments to IAS 28, I relied on the IASB's announcement and slides, not the amendment itself.
 
 **Assumption and judgements, not rules**
