@@ -1,7 +1,7 @@
 # IFRS 18 and Saher Distributors Limited: what changes and what to decide
 
 **For:** Chief Financial Officer, Saher Distributors Limited (SDL)
-**Date:** 16 December 2026 (fifth draft)
+**Date:** 16 December 2026 (final draft)
 **Amounts:** Rs million, year ended 30 June 2026, unless stated
 
 ## Summary
@@ -23,7 +23,7 @@ The 180 is interest income of 140 and dividends of 40. Both move out of operatin
 
 **You need to decide three things:**
 
-1. **Loan:** ask the bank to keep testing the covenant on today's formula, and sign this before 30 June 2027.
+1. **Loan:** find out how the agreement defines EBITDA. If it follows published operating profit, ask the bank to keep today's formula, and sign this before 30 June 2027.
 2. **EBITDA:** replace it in public reports with the subtotal IFRS 18 itself lists: operating profit before depreciation, amortisation and IAS 36 impairment. It is 1,965 if SDL had no such impairment, which must be confirmed.
 3. **Adjusted profit after tax:** retire it, and show the vehicle disposal gain on its own line instead.
 
