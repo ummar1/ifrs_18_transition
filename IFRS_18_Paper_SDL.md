@@ -2,14 +2,14 @@
 
 **For:** Chief Financial Officer, Saher Distributors Limited (SDL)
 **Date:** 16 December 2026
-**Status:** First draft
+**Status:** Second draft. Open points are marked "to be settled with SDL"
 **Amounts:** Rs million, year ended 30 June 2026, unless stated
 
 ## Summary
 
 **SDL's profit does not change, but its operating profit does.** On the 2026 figures, operating profit falls from 1,845 to 1,665 (down 180, or 9.8%). Interest of 140 and dividends of 40 leave operating profit and move to a new investing category. Profit before taxation stays at 1,510 and profit for the year at 1,060.
 
-**EBITDA falls with it.** SDL's formula, applied to the new operating profit, gives 1,965 instead of 2,145. Covenant cover falls from 5.23 to 4.79 times against a minimum of 4. SDL still passes, but the EBITDA headroom shrinks from 505 to 325. Which figure the bank will use depends on the loan agreement, which I have not seen.
+**EBITDA falls with it.** SDL's formula, applied to the new operating profit, gives 1,965 instead of 2,145. Covenant cover falls from 5.23 to 4.79 times against a minimum of 4. SDL still passes, but the EBITDA headroom shrinks from 505 to 325. Which figure the bank will use depends on the loan agreement, whose terms are to be settled with SDL.
 
 **Investor briefings come into the audited notes.** Adjusted profit after tax will need a reconciliation note. So will EBITDA if SDL keeps today's formula.
 
@@ -98,7 +98,14 @@ Two of these depend on facts I do not have.
 - **Exchange loss (F).** If the supplier gave extended credit, SDL would have to judge whether the loss relates to the purchase (operating) or to the interest element (financing) [IFRS 18 para B67]. The facts mention only an amount owed, so operating follows.
 - **Workers' funds (E).** Moving them to income taxes would need a conclusion that they are IAS 12 taxes, which SDL's current presentation does not support.
 
-**A live issue on tax.** The IFRS Interpretations Committee's view was that charges outside IAS 12 cannot enter the income taxes category (KPMG, 2026, p. 13, a secondary source). The IASB has since published an exposure draft that would admit a charge only where legislation makes a company pay either income tax or that charge; comments close on 9 April 2027 [IASB ED page]. If any of SDL's 450 taxation is a minimum or final tax outside IAS 12, it would today fall into operating profit, the residual category [IFRS 18 para 52]. I have kept the whole 450 in income taxes, as SDL reports it. ICAP lists a clarification of its guidance on minimum and final taxes [ICAP 2025, p. 163], so the point is worth checking.
+**A live issue on tax.** The IFRS Interpretations Committee's view was that charges outside IAS 12 cannot enter the income taxes category, and would generally be operating [ED/2026/2, p. 4]. In December 2026 the IASB proposed an exception for a charge that directly substitutes for income tax [ED/2026/2, proposed para 67A, p. 9]. It is only a proposal, with no effective date yet [ED/2026/2, proposed para C1B, p. 13].
+
+It would probably not help SDL:
+
+- **Workers' funds (70).** The exception does not apply where all of a company's operations are subject to income tax [ED/2026/2, proposed para B59B, p. 12]. SDL reports taxation of 450 as well as the 70.
+- **Taxation (450).** If any of it is a minimum or final tax outside IAS 12, it would fall into operating profit under IFRS 18 as issued [IFRS 18 para 52]. The IASB chose not to say how the proposal treats taxes set at the higher of an income tax and another charge [ED/2026/2, p. 29].
+
+I have kept the whole 450 in income taxes, as SDL reports it. ICAP lists a clarification of its guidance on minimum and final taxes [ICAP 2025, p. 163], so the point is worth checking.
 
 **The associate.** Amendments to IAS 28 in June 2026 clarify who may measure associates at fair value: companies whose main business is investing in particular types of asset [IASB Update, slides 3, 44]. On my conclusion above, SDL does not qualify. It also could not use the related option to change its election on transition [IFRS 18 para C7]. The 75 stays equity-accounted and in investing.
 
@@ -227,7 +234,7 @@ The stakes are more than the ratio. If a breach on or before the reporting date 
 | Outside the paragraph 118 list? [IFRS 18 para 117(c)] | Yes: it includes 180 of investing income | **No: it is listed** [IFRS 18 para 118(b)] | Yes: it leaves out a gain |
 | **Conclusion** | **MPM** | **Not an MPM** | **MPM** |
 
-**One fact could change this.** Public communications include press releases and investor presentations, but not oral statements, transcripts or social media posts [IFRS 18 para B119]. The Interpretations Committee has also concluded that confidential presentations to a few identifiable investors do not count [IFRIC Update, November 2026, Agenda Paper 9]. If SDL's measures were only ever spoken, they would not be MPMs. I have assumed slides or releases exist.
+**One fact could change this.** Public communications include press releases and investor presentations, but not oral statements, transcripts or social media posts [IFRS 18 para B119]. The Interpretations Committee has also concluded that confidential presentations to a few identifiable investors do not count [IFRIC Update, November 2026, Agenda Paper 9]. If SDL's measures were only ever spoken, they would not be MPMs. This paper assumes the briefings are written.
 
 **Could SDL rebut the presumption?** It would have to show that the measure does not give management's view and that it has another reason to publish it [IFRS 18 para B124]. Meeting an external request is an accepted reason [IFRS 18 para B129(c)]. But SDL computes and reports both measures itself, so I see no evidence for a rebuttal.
 
@@ -251,7 +258,7 @@ Owners are suggested, because the facts do not give SDL's organisation chart.
 | 4 | Retire Adjusted profit after tax after the 2027 annual results, and minute the decision | CFO, then Audit Committee | 31 March 2027 | Avoids a recurring note for one item. Prior-period briefings can count unless evidence shows the measure will not be used again [IFRS 18 paras B121–B122] |
 | 5 | Open separate ledger codes for items A to I, and recode July to December 2026 | Financial Controller | 31 January 2027 | The comparative year is almost half over |
 | 6 | Split depreciation and employee benefits by function line | Financial Controller | 28 February 2027 | Needed for the paragraph 83 note |
-| 7 | Confirm whether the 450 and the 70 are IAS 12 taxes, IAS 19 benefits or neither | Head of Tax, with auditors | 28 February 2027 | Anything outside IAS 12 would move operating profit. It also lets SDL comment on the exposure draft by 9 April 2027 |
+| 7 | Confirm whether the 450 and the 70 are IAS 12 taxes, IAS 19 benefits or neither | Head of Tax, with auditors | 28 February 2027 | Anything outside IAS 12 would move operating profit. It also lets SDL comment on the exposure draft by 9 April 2027 [ED/2026/2, p. 8] |
 | 8 | Prepare the half year to 31 December 2026 on both bases, with the cash flow statement | Financial Controller | 31 March 2027 | Tests the process, the interim comparatives and the balance sheet question |
 | 9 | Brief investors using a one-page bridge like Table 2 | Head of Investor Relations | Before the September 2027 quarterly report | Explains a lower operating profit before it is read as weaker trading |
 
@@ -259,49 +266,47 @@ Owners are suggested, because the facts do not give SDL's organisation chart.
 
 ## References
 
-IFRS 18, IAS 7 and IAS 34 paragraphs were read in AASB 18, the Australian standard that incorporates IFRS 18. "Aus" paragraphs and Australian dates were ignored. IFRS numbering is used throughout; AASB 107 is IAS 7 and AASB 134 is IAS 34.
+Paragraph citations are to the IASB's own text of IFRS 18, IAS 7 and IAS 34.
 
 **Primary sources**
 
-1. *AASB 18 Presentation and Disclosure in Financial Statements* (incorporating IFRS 18; Appendix D amends AASB 107 and AASB 134). Australian Accounting Standards Board, June 2024. Registered text: https://www.legislation.gov.au/F2024L00708/asmade/2024-06-20/text/original/epub/OEBPS/document_1/document_1.html. The AASB copy, https://aasb.gov.au/admin/file/content105/c9/AASB18_06-24.pdf, redirected to another organisation's home page on 16 December 2026.
-2. *Basis for Conclusions on IFRS 18*, cited as IFRS 18 BC. IASB, April 2024. Read in the copy hosted by New Zealand's External Reporting Board: https://www.xrb.govt.nz/dmsdocument/6011/
-3. *Illustrative Examples on IFRS 18*, cited as IFRS 18 IE. IASB, 2026 edition: https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ifrs18-ie.html
-4. *IFRS 18 Presentation and Disclosure in Financial Statements*, standard page (confirms the effective date). IFRS Foundation, accessed 16 December 2026: https://www.ifrs.org/issued-standards/list-of-standards/ifrs-18-presentation-and-disclosure-in-financial-statements/
-5. *S.R.O. 2444(I)/2025, Adoption of IFRS 18 and IFRS 19*. SECP, 12 December 2025: https://www.secp.gov.pk/ur/document/sro-2444-of-2025-adoption-of-ifrs-18-and-ifrs-19/?ind=1766035210506&filename=SRO-2444-of-2025-Adoption-of-IFRS-18-and-IFRS-19.pdf&wpdmdl=63251&refresh=6b221e7d19f4c1797398141
-6. *Reports of the Boards 2025*, cited as ICAP 2025. Institute of Chartered Accountants of Pakistan, 2025: https://icap.org.pk/view/?add=per%2Ficap%2Fannualreports%2F&file=Reports-of-the-Boards-2025.pdf
-7. *IASB Update*, Agenda Paper 1A. IASB, November 2026: https://www.ifrs.org/content/dam/ifrs/meetings/2026/november/gpf/ap1a-iasb-update.pdf
-8. *Exposure Draft: Presentation of Tax Charges that Substitute for Income Taxes*, project page, cited as IASB ED page. IASB, December 2026: https://www.ifrs.org/projects/work-plan/presentation-taxes-other-changes-not-income-taxes-scope-ias-12-ifrs-18/ed-cl-presentation-tax-charges-income-taxes/
-9. *IFRIC Update November 2026*. IFRS Interpretations Committee: https://www.ifrs.org/news-and-events/updates/ifric/2026/ifric-update-november-2026/
-
-**Secondary source**
-
-10. *IFRIC Agenda Decisions*. KPMG Australia, 30 September 2026: https://assets.kpmg.com/content/dam/kpmgsites/au/pdf/2026/ifrs-agenda-decisions-30-september-2026.pdf.coredownload.inline.pdf
+1. *IFRS 18 Presentation and Disclosure in Financial Statements*, 2026 edition. IASB, issued April 2024: https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ifrs18.html
+2. *IAS 7 Statement of Cash Flows*, 2026 edition, as amended by IFRS 18. IASB: https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias7.html
+3. *IAS 34 Interim Financial Reporting*, 2026 edition, as amended by IFRS 18. IASB: https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias34.html
+4. *Basis for Conclusions on IFRS 18*, cited as IFRS 18 BC. IASB, April 2024. Read in the copy hosted by New Zealand's External Reporting Board: https://www.xrb.govt.nz/dmsdocument/6011/
+5. *Illustrative Examples on IFRS 18*, cited as IFRS 18 IE. IASB, 2026 edition: https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ifrs18-ie.html
+6. *IFRS 18 Presentation and Disclosure in Financial Statements*, standard page (confirms the effective date). IFRS Foundation, accessed 16 December 2026: https://www.ifrs.org/issued-standards/list-of-standards/ifrs-18-presentation-and-disclosure-in-financial-statements/
+7. *S.R.O. 2444(I)/2025, Adoption of IFRS 18 and IFRS 19*. SECP, 12 December 2025: https://www.secp.gov.pk/ur/document/sro-2444-of-2025-adoption-of-ifrs-18-and-ifrs-19/?ind=1766035210506&filename=SRO-2444-of-2025-Adoption-of-IFRS-18-and-IFRS-19.pdf&wpdmdl=63251&refresh=6b221e7d19f4c1797398141
+8. *Reports of the Boards 2025*, cited as ICAP 2025. Institute of Chartered Accountants of Pakistan, 2025: https://icap.org.pk/view/?add=per%2Ficap%2Fannualreports%2F&file=Reports-of-the-Boards-2025.pdf
+9. *IASB Update*, Agenda Paper 1A. IASB, November 2026: https://www.ifrs.org/content/dam/ifrs/meetings/2026/november/gpf/ap1a-iasb-update.pdf
+10. *Exposure Draft IASB/ED/2026/2, Presentation of Tax Charges that Substitute for Income Taxes: Proposed amendments to IFRS 18*, cited as ED/2026/2. IASB, December 2026: https://www.ifrs.org/content/dam/ifrs/project/presentation-of-tax-charges-that-substitute-for-income-taxes/ed-iasb-2026-2-presentation-tax-charges.pdf
+11. *IFRIC Update November 2026*. IFRS Interpretations Committee: https://www.ifrs.org/news-and-events/updates/ifric/2026/ifric-update-november-2026/
 
 **Company facts**
 
-11. "The Company: Saher Distributors Limited", *Graded Assignment 1: IFRS 18 Transition*, pp. 5–7. ICAP. SDL is fictional.
+12. "The Company: Saher Distributors Limited", *Graded Assignment 1: IFRS 18 Transition*, pp. 5–7. ICAP. SDL is fictional.
 
 ## What I could not verify
 
-**Missing from the company facts**
+**To be settled with SDL (not in the company facts)**
 
 - How the loan agreement defines EBITDA and finance costs, its accounting basis, and its test dates.
 - The tax on the vehicle disposal gain, so Adjusted profit after tax is shown only as a formula.
 - Whether the 450 taxation is wholly IAS 12 tax, and how the 70 divides between the two workers' funds.
 - Whether the foreign supplier gave extended credit (item F).
 - The split of depreciation and employee benefits by function, and whether there were impairment losses.
-- Whether SDL's briefings are written or only spoken.
 
 **Limits on the sources**
 
-- The AASB links did not work live when tested: the standard redirected elsewhere and the Basis for Conclusions returned an outage notice. I read the same standard on the Australian Federal Register of Legislation. The Basis for Conclusions and Illustrative Examples came from the other hosts listed above.
-- The AASB 18 text dates from June 2024, so it excludes later amendments. For the June 2026 IAS 28 amendments I relied on the IASB's slides, not the amendment itself.
-- I read references 2 to 10 through a web reading tool that returns extracts, not the original page images. Check the slide numbers and the page numbers for ICAP and KPMG against the documents before this paper is issued.
+- I first read the cited paragraphs in full in the Australian reprint of IFRS 18 (AASB 18), then checked each one against extracts of the IASB's text.
+- The Basis for Conclusions is the IASB's document, read in a copy hosted by New Zealand's External Reporting Board, because I could not open one on the IASB's site.
+- For the June 2026 IAS 28 amendments I relied on the IASB's slides, not the amendment itself.
+- I read references 1 to 11 through a web reading tool that returns extracts, not the original page images.
 - The S.R.O. has one main paragraph and a proviso, with no clause numbers, and I could not see page numbers. It is therefore cited by paragraph.
-- I read the IASB's web page for the December 2026 exposure draft, not the draft itself.
 - I found no SECP statement on early application of IFRS 18.
 
-**My judgement, not a rule**
+**My judgement or assumption, not a rule**
 
+- SDL's investor briefings are written, so its measures count as public communications.
 - SDL has no specified main business activity.
 - A third balance sheet is unlikely to be needed.
